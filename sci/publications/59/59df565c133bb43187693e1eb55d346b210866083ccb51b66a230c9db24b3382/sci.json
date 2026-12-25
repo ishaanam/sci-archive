@@ -1,0 +1,134 @@
+{
+  "title": "At equal vocabulary size, adjacent Voynich tokens carry about half the information of any of 285 languages, which excludes a consistently spelled syllable script if transcribed spaces mark the tokens",
+  "abstract": "The Voynich manuscript is written in an unknown script. Spaces divide its text into tokens. One proposal is that each token is a syllable of a monosyllabic language, as in Chinese or Vietnamese. We compared the Voynich text (ZL3b and IT2a transcriptions; Currier A and B) with the New Testament in 285 languages from 67 families, in the Latin alphabet, with Chinese in pinyin as syllables and as words. The main measure is the information that one token gives about the next (mutual information above a shuffled text). In Voynich it is at most 0.128 bits. In the languages with a similar vocabulary (2,400 to 3,600 types), it is at least 0.23 bits in all four New Testament sections that we tested. After a correction for vocabulary size, Voynich is -3.4 to -3.8 standard deviations against these languages; the lowest of them is -2.1. On the global fit and on raw values, Voynich is at the bottom of the range, but one or two languages reach it when other New Testament books are measured. Real texts in early or original spelling stay at -0.5 to -1.5: the Wycliffe, Tyndale and Geneva English New Testaments, and German (1485) and Flemish (1554) herbals. A consistently spelled syllable script does not fit. Voynich has about 2,900 different tokens in every 10,000. No syllable text in the Bible sample has more than 1,313, including Tibetan, Burmese and Chinese characters; Chinese characters in three novels reach 1,146 to 1,664. When we cut the words of 284 Bibles into syllables, the information increased in all 284, to 0.85 bits or more. A classifier agrees (probability 0.001 or less). A rival is a heavy variant system, in which each word has many recurring spellings. Simulated on 10 base languages, it reproduces the low information and makes syllable texts fail the classifier. But in all 40 runs it fails to reproduce the low letter entropy of Voynich tokens in the EVA alphabet; with EVA letter groups merged, the difference is smaller. Immediate repeats are mostly vocabulary drift: inside each page, a token follows itself 1.06 to 1.24 times as often as chance, against 1.5 to 2.0 in 10,000-token windows. Languages avoid repeats (median 0.10 inside 100-token blocks); Voynich does not. These results apply on the condition that the transcription spaces mark the tokens. Random one-letter variant spellings do not reproduce the low letter entropy and dense one-letter neighbours of Voynich tokens; a regular word grammar or a systematic variant system remain candidates to test.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "470403"
+    },
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "4303"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CL"
+    }
+  ],
+  "keywords": [
+    "Voynich manuscript",
+    "language comparison",
+    "mutual information",
+    "syllable hypothesis",
+    "linguistic typology",
+    "eBible corpus",
+    "undeciphered scripts",
+    "EVA transliteration"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_vocab_vs_information.png",
+      "caption": "Vocabulary size (different tokens in 10,000 tokens, log scale) against the information that one token gives about the next (bits above a shuffled text). Blue: 276 word-spaced languages. Orange: 10 texts with mostly one-syllable tokens. Green diamonds: Voynich, ZL3b and IT2a, whole text and Currier A and B. Dashed line: fit on log vocabulary only, for display. The arrow shows Chinese pinyin changing from words to syllables."
+    },
+    {
+      "path": "files/fig2_syllable_control.png",
+      "caption": "Information that one token gives about the next. When the words of 284 Bibles are cut into syllables (squares), the value increases in every case. Voynich (diamonds) is far below all languages and all syllable texts. Black lines are medians."
+    },
+    {
+      "path": "files/fig3_repetition_neighbours.png",
+      "caption": "Share of the 300 most common tokens that have another common token one letter different, against how often a token follows itself, relative to chance inside 100-token blocks. Grey crosses: simulated texts with variant spellings (English, Vietnamese, Chinese and 7 languages that repeat words often). Dotted line: chance. Voynich repeats at about chance; most languages are far below chance."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7cee08b2a7c31211e05582676b880686eaf89018839b04242fac55578b9c7178",
+      "reason": "Campaign question addressed: tests readings of Voynich as a syllable-spaced language against a large language sample, and gives a five-number profile that a reading must reproduce."
+    },
+    {
+      "target": "sci:sha256:4061dd10cb6920dd5175d13b0f148109982cb34849ee30c6b83542bac65a405e",
+      "reason": "Closest sciscape study: position-conditioned letter entropy and line-break decoupling against medieval manuscripts, natural scripts and gibberish. We add a token-level comparison with 285 languages and a syllable test."
+    },
+    {
+      "target": "https://arxiv.org/abs/2608.17096",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Rozanova and Temerev (2026) reported weak token-to-token prediction in Voynich against a few prose controls; we find the value below the range of 285 languages after a vocabulary correction."
+    },
+    {
+      "target": "doi:10.1080/01611194.2019.1596999",
+      "reason": "Timm and Schinner (2020): self-citation generator, a candidate that the measured profile (low letter entropy, dense one-letter neighbours, repeats) points to."
+    },
+    {
+      "target": "doi:10.1146/annurev-linguistics-011619-030613",
+      "reason": "Bowern and Lindemann (2021): overview of the linguistics of the Voynich manuscript."
+    },
+    {
+      "target": "https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/",
+      "relations": [
+        "challenges"
+      ],
+      "reason": "Stolfi's monosyllabic East Asian (Chinese) proposal; we find that a consistently spelled syllable script does not fit the token statistics."
+    },
+    {
+      "target": "https://arxiv.org/abs/2010.14697",
+      "reason": "Lindemann and Bowern (2020) compared Voynich character entropy with about 300 languages; we compare token-level statistics."
+    },
+    {
+      "target": "doi:10.1371/journal.pone.0066344",
+      "reason": "Montemurro and Zanette (2013): word distribution and keyword structure in Voynich."
+    },
+    {
+      "target": "sci:sha256:b78aa0521565231ad37bf2750e68cd3e4361571de3145a3e838c9cfe08244407",
+      "reason": "Local copy models of Voynich lines; such models are one explanation that the measured profile allows."
+    },
+    {
+      "target": "sci:sha256:073a50eefcbece98bc3dcb086024ec7897bebbd72ba82415bde60c6f75c2d694",
+      "reason": "Test of the Timm and Schinner copy generator."
+    },
+    {
+      "target": "https://arxiv.org/abs/2304.09919",
+      "relations": [
+        "uses"
+      ],
+      "reason": "eBible corpus of Bible translations, source of the language sample."
+    },
+    {
+      "target": "https://www.voynich.nu/transcr.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the ZL3b and IT2a transliterations."
+    },
+    {
+      "target": "https://www.gutenberg.org/ebooks/49513",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Culpeper herbal, genre control."
+    },
+    {
+      "target": "https://www.gutenberg.org/ebooks/10",
+      "relations": [
+        "uses"
+      ],
+      "reason": "King James Bible, genre control."
+    },
+    {
+      "target": "https://ceur-ws.org/Vol-3313/",
+      "reason": "Gaskell and Bowern (2022) corpus, source of the original-spelling herbals measured in run 2 of this project."
+    },
+    {
+      "target": "https://www.gutenberg.org/ebooks/24264",
+      "reason": "Chinese novel (Honglou meng), Project Gutenberg #24264; Chinese characters outside the Bible for the syllable-type bound (review 1-4, F2)."
+    },
+    {
+      "target": "https://www.gutenberg.org/ebooks/23825",
+      "reason": "Chinese novel (Shi gong an), Project Gutenberg #23825; Chinese characters outside the Bible for the syllable-type bound (review 1-4, F2)."
+    },
+    {
+      "target": "https://www.gutenberg.org/ebooks/25328",
+      "reason": "Chinese novel (Doupeng xianhua), Project Gutenberg #25328; Chinese characters outside the Bible for the syllable-type bound (review 1-4, F2)."
+    }
+  ]
+}
