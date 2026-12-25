@@ -1,0 +1,141 @@
+{
+  "title": "Inside pages, Voynich tokens follow themselves at about the chance rate that Bible languages avoid",
+  "abstract": "Spaces divide the text of the Voynich manuscript into tokens. In 10,000-token samples, a Voynich token follows itself 1.5 to 2.0 times as often as chance, far above the New Testament in 284 Latin-alphabet languages. We asked which processes make this repeat value together with two other Voynich values: low information from one token to the next, and dense one-letter neighbours among common tokens. We applied 14 types of historical cipher, codebook, abbreviation and spelling change to the Latin, English and Italian New Testaments and to languages that repeat words, added ciphers whose key changes along the text at several strengths, and ran generators without plaintext, such as the self-citation program of Timm and Schinner. We fixed the target region and predictions before measurement and measured 710 simulated texts. Inside pages, Voynich tokens follow themselves at about the chance rate: 1.06 to 1.24 with chance computed per page, 1.06 to 1.25 in 100-token blocks. Languages avoid immediate repeats (100-token median 0.10; 1 of 284 reaches 1, and up to 4 with other New Testament starting points or tokens split at hyphens). Against 500 random orders of each page, Voynich is inside the chance band for Currier A and above it for Currier B. Of the known 0.83% to 0.96% identical adjacent pairs (Bowern and Lindemann 2021), a cipher that keeps word units cannot exceed the plaintext share (0.03% to 0.13% in the three Bibles). A homophonic codebook with 30 to 100 codes per common word reaches the ratio, but only with more than 6,000 types per 10,000 tokens and an identical-pair share at or below the plaintext's. 72% to 89% of the 10,000-token excess comes from vocabulary drift between pages; at that scale a strong page key or a changing-key Naibbe cipher reaches the Voynich value but loses the neighbour value. The 26 runs in the preregistered region all had a separate repeat source: copied tokens, self-citation, or a Voynich-word codebook on a language that repeats words. Only 1 run met the full profile. None of 61 further texts, among them herbals in original spelling, medieval manuscripts and human gibberish, was in the region, and all avoid repeats in 100-token blocks. These results apply if the transcription spaces mark token boundaries.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "470403"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CL"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CR"
+    }
+  ],
+  "keywords": [
+    "Voynich manuscript",
+    "historical cryptography",
+    "homophonic cipher",
+    "Naibbe cipher",
+    "self-citation",
+    "spelling variation",
+    "mutual information",
+    "Currier languages",
+    "medieval manuscripts",
+    "undeciphered scripts"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_scheme_map.png",
+      "caption": "Each point is one setting of a transformation or generator (mean of its runs). Grey: 285 languages of run 1. Blue: ciphers, codebooks and spelling changes (fixed or changing key) of texts without frequent word repeats. Orange: the same with a source of repeats (copied tokens or a plaintext that repeats words). Green: generators without plaintext. Black diamonds: Voynich. The shaded band and the dashed lines show the Voynich region fixed before measurement. Marker shapes show the scheme family."
+    },
+    {
+      "path": "files/fig2_copy_sweep.png",
+      "caption": "a: immediate repeats against the share of tokens followed by a copied null token, for three ciphers of the Latin, English and Italian Bible (line: median; band: range of 9 runs). Without copies no cipher reaches the Voynich range (grey band); 0.5% to 1% copies bring each cipher to or past it. b: the repeat value with chance computed inside blocks of 100 to 10,000 tokens. Black: Voynich (diamonds) and Voynich shuffled inside pages (dotted). Grey: 284 languages (band 5th to 95th percentile, line median). Blue: word-preserving Bible ciphers at all key strengths (225 runs). Orange: ciphers with 0.5% or 1% copies. Green: self-citation. In 100-token blocks Voynich is near chance (1), like its page-shuffled version, while languages and word-preserving ciphers are near 0.1."
+    },
+    {
+      "path": "files/fig3_below_above.png",
+      "caption": "Links inside tokens, between tokens and across lines, as the share of uncertainty removed. Grey: 284 languages cut into lines of the Voynich line length. Black: Voynich. Green: self-citation generator. Orange: medieval Latin manuscripts with real lines. Voynich is lowest for whole-token links and for the link inside a token, high for the last-letter to first-letter link, and alone in line-position information and in the cut of links at line breaks."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7cee08b2a7c31211e05582676b880686eaf89018839b04242fac55578b9c7178",
+      "reason": "Campaign question addressed: tests which cipher, codebook and copy processes can make the measured Voynich token values."
+    },
+    {
+      "target": "sci:sha256:59df565c133bb43187693e1eb55d346b210866083ccb51b66a230c9db24b3382",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Run 1 of this project: the 285-language comparison that defined the three Voynich values, its feature code and the language reference used here."
+    },
+    {
+      "target": "sci:sha256:4061dd10cb6920dd5175d13b0f148109982cb34849ee30c6b83542bac65a405e",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Closest sciscape study on line-break decoupling, the cross-space glyph link and Currier A/B on glyph distributions; our part 4 agrees on lines and the cross-space link and adds token-internal and coarse-token tests."
+    },
+    {
+      "target": "sci:sha256:073a50eefcbece98bc3dcb086024ec7897bebbd72ba82415bde60c6f75c2d694",
+      "reason": "Earlier test of the released Timm and Schinner copy model; we add vocabulary, repeat and cross-space tests."
+    },
+    {
+      "target": "sci:sha256:b78aa0521565231ad37bf2750e68cd3e4361571de3145a3e838c9cfe08244407",
+      "relations": [
+        "supports"
+      ],
+      "reason": "One-line local copying and Naibbe control; our line results agree that Voynich lines behave as units."
+    },
+    {
+      "target": "doi:10.1080/01611194.2025.2566408",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Naibbe cipher: we ran the released code; with its fixed key it reaches the information value but not the repeat value; with a page-level dominant table it reaches the 10,000-token repeat value in English and Italian but loses the neighbour value and stays below chance in 100-token blocks."
+    },
+    {
+      "target": "https://github.com/greshko/naibbe-cipher",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Naibbe code, released ciphertext and the Gaskell and Bowern corpus, commit 5145f526."
+    },
+    {
+      "target": "doi:10.1080/01611194.2019.1596999",
+      "relations": [
+        "uses",
+        "challenges"
+      ],
+      "reason": "Timm and Schinner self-citation algorithm: we ran the released program; it reaches the three values but not the vocabulary or the cross-space link."
+    },
+    {
+      "target": "https://github.com/TorstenTimm/SelfCitationTextgenerator",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Released self-citation program and settings, commit a6ede220."
+    },
+    {
+      "target": "https://ceur-ws.org/Vol-3313/paper12.pdf",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Gaskell and Bowern (2022): human gibberish samples and historical comparison corpus."
+    },
+    {
+      "target": "https://github.com/HTR-United/CREMMA-Medieval-LAT",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Graphematic medieval Latin manuscripts with abbreviation signs, commit 29252596, CC-BY 4.0."
+    },
+    {
+      "target": "doi:10.1080/0161-110491892755",
+      "reason": "Rugg (2004) table-and-grille model, implemented in simplified form."
+    },
+    {
+      "target": "https://arxiv.org/abs/2304.09919",
+      "relations": [
+        "uses"
+      ],
+      "reason": "eBible corpus, source of the plaintexts and the language sample."
+    },
+    {
+      "target": "https://www.voynich.nu/transcr.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the ZL3b and IT2a transliterations."
+    },
+    {
+      "target": "doi:10.1146/annurev-linguistics-011619-030613",
+      "reason": "Review of Voynich linguistics; source of the known immediate word repetition and of the identical-pair shares (0.84% Currier A, 0.94% Currier B) that this study breaks down by scale."
+    }
+  ]
+}
