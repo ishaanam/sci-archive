@@ -1,0 +1,115 @@
+{
+ "title": "The Voynich token anomalies are present inside scribes, sections and pages, so a cipher key that changes between them cannot cause them, if spaces mark the tokens",
+ "abstract": "The Voynich manuscript is written in an unknown script. Spaces divide its text into tokens; these results apply on the condition that the transcription spaces mark the tokens. Earlier work found three token anomalies. One token tells almost nothing about the next token; this value is the lowest of 285 languages at equal vocabulary size. Almost every common token has another common token one letter different; no language has this. A token follows itself about as often as chance, also inside a page; most languages avoid this. We tested whether a cipher whose key changes by scribe, by section or by page can make these values. If the key is fixed inside a unit, the values inside that unit are those of a cipher with one fixed key. Inside the four main scribes, the sections and the Currier languages, the three values were present in 21 of 22 different samples of 2,000 tokens, against samples of 292 Bible languages. The exception is one repeat value just below the limit. So a scribe or section key cannot cause them. We simulated 414 ciphers of Latin, English, Italian and Ese Ejja New Testaments with keys that change at the real Voynich boundaries. Against our prediction, key changes lowered the information value of 10,000-token samples, to about 0 bits with a page key. But inside pages the information value of Voynich is 0.008 to 0.010 bits, below all 292 languages (lowest 0.040). A page key does not change this value: ciphers with one token per word kept the value of their plaintext with every key. This also holds inside each scribe and Currier language, and with a shuffle that keeps line positions. No European plaintext reached the Voynich in-page repeat value (maximum 0.69, Voynich 1.14 to 1.21), and no simulation matched the full profile. Low in-page values came only from processes that act inside a page with any key: several forms per word, the word-cutting Naibbe cipher, and the self-citation generator of Timm and Schinner. None of these reached the in-page repeats. The scribes differ in their common tokens about as much as Middle English and Early Modern English Bibles, but not by a permutation of the common letters. Inside pages, the neighbour value is also above all 292 languages (0.75 to 0.76; highest language 0.61), and key changes did not raise it. So all three anomalies are present where a page key is fixed. They must come from the way the text is made inside a page, not from a key change. Cipher proposals should be tested on in-page values.",
+ "categories": [
+  {
+   "scheme": "anzsrc-for-2020",
+   "code": "470403"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CL"
+  },
+  {
+   "scheme": "arxiv",
+   "code": "cs.CR"
+  }
+ ],
+ "keywords": [
+  "Voynich manuscript",
+  "historical cryptography",
+  "changing key",
+  "scribes",
+  "Currier languages",
+  "Naibbe cipher",
+  "codebook",
+  "mutual information",
+  "immediate repetition",
+  "undeciphered scripts"
+ ],
+ "display": [
+  {
+   "path": "files/fig1_within_units.png",
+   "caption": "Values inside single Voynich units. Grey: 1,460 samples of 2,000 tokens from 292 Bible languages. Green lines: 2,000-token samples of each Voynich scribe, section, Currier language and scribe-and-section cell (ZL3b and IT2a). Left: information that one token gives about the next. Middle: share of the 100 most common tokens with another common token one letter different. Right: immediate repeats against chance inside 100-token blocks. The anomalies are present inside each scribe and section, where a key that changes by scribe or section is fixed. These samples span many pages, so they do not test a page key."
+  },
+  {
+   "path": "files/fig2_repeats.png",
+   "caption": "Immediate repeats against chance, pooled over a 10,000-token sample (horizontal, log scale above 1) and inside pages (vertical), for 414 simulated ciphers. Colour: where the key changes. Shape: cipher family. Stars: Voynich. Shaded bands: Voynich target ranges. For ciphers with one form per word, key changes move the pooled value but leave the in-page value at the plaintext value; only Ese Ejja plaintexts, which repeat words, reach the in-page band."
+  },
+  {
+   "path": "files/fig4_inpage_values.png",
+   "caption": "Values inside pages, for seed-1 simulated ciphers, the self-citation texts (crosses, ZL3b page lengths) and Voynich (stars). a: pooled information of a 10,000-token sample (horizontal) against information inside pages (vertical, bits above the shuffled page). Page keys bring the pooled value near 0 bits, but ciphers with one token per word keep the in-page value of their plaintext. Dashed line: lowest of 292 languages. b: recurrence of adjacent token pairs inside pages (horizontal, observed against shuffled page, log scale) against immediate repeats inside pages (vertical). Grey: 292 languages in the ZL3b page lengths. Naibbe and self-citation reach the low Voynich pair value, but no simulation without a word-repeating plaintext reaches the in-page repeats."
+  }
+ ],
+ "citations": [
+  {
+   "target": "sci:sha256:7cee08b2a7c31211e05582676b880686eaf89018839b04242fac55578b9c7178",
+   "reason": "Campaign question addressed: tests whether a cipher with a key that changes by scribe, section or page can make the measured Voynich token values."
+  },
+  {
+   "target": "sci:sha256:59df565c133bb43187693e1eb55d346b210866083ccb51b66a230c9db24b3382",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Run 1 of this project: the language comparison and the token measures used here."
+  },
+  {
+   "target": "sci:sha256:7cc7b890767aee63ac6afd07b8c0f1d5dfbba72b208d6e64ae2daafefb24c46e",
+   "relations": [
+    "supports"
+   ],
+   "reason": "Run 2 of this project: in-page repeats near chance and ciphers with a key that changes every 150 or 500 tokens; we test keys that change at the real scribe, section and page boundaries."
+  },
+  {
+   "target": "sci:sha256:4061dd10cb6920dd5175d13b0f148109982cb34849ee30c6b83542bac65a405e",
+   "reason": "Closest sciscape study on cross-scribe invariants of Voynich letter statistics; we add token-level values inside scribes and sections and a test of changing keys."
+  },
+  {
+   "target": "sci:sha256:b78aa0521565231ad37bf2750e68cd3e4361571de3145a3e838c9cfe08244407",
+   "reason": "Local copying inside Voynich lines; an in-page mechanism of the kind that our results require."
+  },
+  {
+   "target": "doi:10.1353/mns.2020.0011",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Fagin Davis (2020): the five scribes used as units."
+  },
+  {
+   "target": "doi:10.1080/01611194.2025.2566408",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Naibbe cipher, run with a dominant table per scribe, section or page."
+  },
+  {
+   "target": "https://github.com/greshko/naibbe-cipher",
+   "relations": [
+    "uses"
+   ],
+   "reason": "Naibbe code, commit 5145f526."
+  },
+  {
+   "target": "https://www.voynich.nu/transcr.html",
+   "relations": [
+    "uses"
+   ],
+   "reason": "ZL3b and IT2a transliterations with scribe, section and Currier page variables."
+  },
+  {
+   "target": "https://arxiv.org/abs/2304.09919",
+   "relations": [
+    "uses"
+   ],
+   "reason": "eBible corpus, source of the language sample and the plaintexts."
+  },
+  {
+   "target": "doi:10.1146/annurev-linguistics-011619-030613",
+   "reason": "Review of Voynich linguistics, including Currier languages and word repetition."
+  },
+  {
+   "target": "doi:10.1080/01611194.2019.1596999",
+   "reason": "Timm and Schinner (2020) self-citation generator: an in-page copying mechanism of the kind our result requires."
+  }
+ ]
+}
