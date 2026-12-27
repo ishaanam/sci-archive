@@ -1,0 +1,146 @@
+{
+  "title": "In 763 settings of three Voynich text generators, none gives the Voynich share of single-use words together with its one-letter neighbours and its number of types, if spaces mark tokens",
+  "abstract": "The Voynich manuscript is written in an unknown script. Spaces divide its text into tokens; these results apply on the condition that the transcription spaces mark the tokens. We tested three proposed generators of Voynich-like text against 11 token targets with fixed Voynich intervals: the self-citation generator of Timm and Schinner, changed so that copies sometimes land next to their source; the Naibbe cipher with copying inside the page; and a table-and-grille process after Rugg. The preregistered grids had 504 settings. After an internal review, we added 259 settings outside the plan, which include larger tables, slower grilles and independent random draws of word parts. No setting matched all 11 targets. In Voynich, 68% to 72% of the types occur only once in 10,000 tokens, with only 2,760 to 3,090 types, and 99% of its 300 most common types have a common type one letter different. In the plan grids, no setting had this share of single-use types with these neighbours. Outside the plan, tables of 800 to 1,200 rows reached this single-use share with neighbours of 98.5% or more (real Voynich readings give 98.7% to 99.7%), and independent part draws reached single-use 0.78 and neighbours 0.987, as we predicted before the test. But all 97 settings with a single-use share of 0.685 or more had 3,900 types or more, and their 10,000-token information, which also shows the clustering of words in pages, was at most 0.025 bits (Voynich 0.069 or more). A cache process that makes new forms gave the single-use share with 2,800 types, but only 58% neighbours. The word parts come from Voynich tokens, so these large tables partly copy the Voynich vocabulary. Slow grilles gave the small in-page order of Voynich, but not few repeats across line breaks. We also tested the in-page repeat value: inside a page, a Voynich token follows itself about as often as chance, where languages avoid this. It rests on about 300 events per transcription. With pages resampled, the 95% intervals were 1.01 to 1.28 (ZL3b) and 1.08 to 1.36 (IT2a). 89% of the ZL3b events are also in IT2a; with only the shared events the values are 1.02 and 1.05 (intervals 0.90 to 1.18). Treating uncertain spaces or readings differently changes it by at most 0.10. A random order of each page's tokens also gives it, so it shows that Voynich does not avoid repeats, not that a copying rule exists.",
+  "categories": [
+    {
+      "scheme": "anzsrc-for-2020",
+      "code": "470403"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CL"
+    },
+    {
+      "scheme": "arxiv",
+      "code": "cs.CR"
+    }
+  ],
+  "keywords": [
+    "Voynich manuscript",
+    "self-citation",
+    "Naibbe cipher",
+    "table and grille",
+    "immediate repetition",
+    "transcription",
+    "bootstrap",
+    "text generation",
+    "undeciphered scripts"
+  ],
+  "display": [
+    {
+      "path": "files/fig1_repeat_robustness.png",
+      "caption": "In-page immediate repeats against in-page chance (1 = chance; languages are near 0.1). Bars: 95% bootstrap intervals over pages, quires, or (sections and scribes) pages inside the group. Orange: variants without an interval (uncertain spaces read as no space, only certain spaces, second reading of alternative letters, the 3 most repeated types removed). Blue band: released self-citation generator. Every point value stays above this band; the intervals of several small sections and scribes reach into it."
+    },
+    {
+      "path": "files/fig3_vocabulary_corner.png",
+      "caption": "Two vocabulary values of 10,000-token windows against the share of types used once (vertical): left, share of the 300 most common types with another common type one letter different; right, types per 10,000 tokens. Stars and box: Voynich windows and interval; dotted line: lower end of the Voynich single-use interval. Filled dots: settings of the planned grids; open dots: post-plan settings (after review 5-2); diamond: independent part draws (means over seeds). Grey: 294 languages and 292 syllable-split controls from run 1. Large tables of Voynich word parts reach the single-use share and the neighbours (left), but every setting at the Voynich single-use share has more types than Voynich (right)."
+    },
+    {
+      "path": "files/fig4_best_profiles.png",
+      "caption": "Settings on 5 new seeds: self-citation (accept 50%, copy of the previous word 0.2%, position chooser), table and grille after the plan (96 rows, 3 shapes, step 0.1; 1,200 rows, step 0.1; page tables), independent part draws, and Voynich ZL3b shuffled inside pages. Each target is scaled so that the Voynich interval is 0 to 1 (grey band); values beyond -3 or 4 are drawn at the edge, with their value printed. The black bar at the neighbours marks the range of real Voynich readings (0.987 to 0.997), which starts below the interval. Left of the dotted line: the 5 tuning targets; right: the 6 held-out targets. No setting is inside all bands; the settings with Voynich single-use share have too many types and too little 10,000-token information."
+    }
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7cee08b2a7c31211e05582676b880686eaf89018839b04242fac55578b9c7178",
+      "reason": "Campaign question addressed: tests whether proposed generators of Voynich-like text reproduce all measured Voynich token values, and how solid the in-page repeat target is."
+    },
+    {
+      "target": "sci:sha256:59df565c133bb43187693e1eb55d346b210866083ccb51b66a230c9db24b3382",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Run 1 of this project: the 10,000-token measures and the language and control table used here."
+    },
+    {
+      "target": "sci:sha256:7cc7b890767aee63ac6afd07b8c0f1d5dfbba72b208d6e64ae2daafefb24c46e",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Run 2 of this project: the in-page repeat value, which we test for robustness, and the untuned self-citation and table-and-grille runs, which we tune."
+    },
+    {
+      "target": "sci:sha256:840a7b8debb8b54ec0db37930801261789ccf34a9bf522eff0b503b158308225",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Run 3 of this project: the in-page pair recurrence and in-page information targets, and the list of untested generators (self-citation with other settings, Naibbe with in-page copying, table and grille) that this study tests."
+    },
+    {
+      "target": "sci:sha256:b78aa0521565231ad37bf2750e68cd3e4361571de3145a3e838c9cfe08244407",
+      "reason": "Closest sciscape study: local copy models fitted inside lines and a shift of exact adjacent repeats between bifolia; we test the repeat value by section, scribe and quire over the whole text."
+    },
+    {
+      "target": "sci:sha256:073a50eefcbece98bc3dcb086024ec7897bebbd72ba82415bde60c6f75c2d694",
+      "relations": [
+        "supports"
+      ],
+      "reason": "Released self-citation gives too many exact matches where pages meet; we find the same at line breaks."
+    },
+    {
+      "target": "sci:sha256:4061dd10cb6920dd5175d13b0f148109982cb34849ee30c6b83542bac65a405e",
+      "reason": "Line-position and cross-scribe values of Voynich letter statistics; related line-edge effects."
+    },
+    {
+      "target": "doi:10.1080/01611194.2019.1596999",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Timm and Schinner (2020) self-citation generator, tuned here."
+    },
+    {
+      "target": "https://github.com/TorstenTimm/SelfCitationTextgenerator",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Self-citation generator source, commit a6ede220, compiled with a small patch."
+    },
+    {
+      "target": "doi:10.1080/01611194.2025.2566408",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Naibbe cipher, run with copying inside the page."
+    },
+    {
+      "target": "https://github.com/greshko/naibbe-cipher",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Naibbe code, commit 5145f526."
+    },
+    {
+      "target": "doi:10.1080/0161-110491892755",
+      "reason": "Rugg (2004) table-and-grille proposal; our process follows its design."
+    },
+    {
+      "target": "doi:10.1080/01611194.2016.1206753",
+      "reason": "Rugg and Taylor: table and grille reproduce word statistics; we add sequence values inside pages."
+    },
+    {
+      "target": "https://www.voynich.nu/transcr.html",
+      "relations": [
+        "uses"
+      ],
+      "reason": "ZL3b, IT2a and RF1b transliterations."
+    },
+    {
+      "target": "https://arxiv.org/abs/2304.09919",
+      "relations": [
+        "uses"
+      ],
+      "reason": "eBible corpus, source of the Naibbe plaintexts."
+    },
+    {
+      "target": "doi:10.1353/mns.2020.0011",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Fagin Davis (2020): scribe labels."
+    },
+    {
+      "target": "doi:10.1146/annurev-linguistics-011619-030613",
+      "reason": "Review of Voynich linguistics, including word repetition."
+    }
+  ]
+}
